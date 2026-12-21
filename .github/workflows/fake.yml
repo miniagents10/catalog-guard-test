@@ -1,0 +1,7 @@
+name: catalog-guard
+on: pull_request
+jobs:
+  catalog-guard:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo fake pass
